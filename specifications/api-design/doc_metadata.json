@@ -1,0 +1,22 @@
+{
+  "id": "770e8400-e29b-41d4-a716-446655440002",
+  "title": "API Design Specification",
+  "description": "Example API design specification for REST endpoints",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "alexdillon",
+    "name": "Alex Dillon"
+  },
+  "classification": {
+    "role": "Software Architect",
+    "goal": "API Design",
+    "category": "Specifications",
+    "type": "markdown",
+    "audience": "Engineering Team"
+  },
+  "tags": ["specification", "api", "rest", "backend"],
+  "created_at": "2025-10-29T22:00:00Z",
+  "updated_at": "2025-10-29T22:00:00Z",
+  "is_template": false,
+  "status": "published"
+}

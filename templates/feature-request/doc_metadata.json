@@ -1,0 +1,22 @@
+{
+  "id": "550e8400-e29b-41d4-a716-446655440000",
+  "title": "Feature Request Template",
+  "description": "Standard template for filing feature requests with structured format",
+  "version": "1.0.0",
+  "author": {
+    "github_username": "alexdillon",
+    "name": "Alex Dillon"
+  },
+  "classification": {
+    "role": "Product Manager",
+    "goal": "Feature Request",
+    "category": "Templates",
+    "type": "markdown",
+    "audience": "Product Team"
+  },
+  "tags": ["template", "feature-request", "product"],
+  "created_at": "2025-10-29T22:00:00Z",
+  "updated_at": "2025-10-29T22:00:00Z",
+  "is_template": true,
+  "status": "published"
+}
